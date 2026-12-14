@@ -149,6 +149,19 @@ p:last-child { margin-bottom: 0; }
 .papers { list-style: none; margin: 1.25rem 0 2rem; padding: 0; }
 .papers li + li { margin-top: 1.35rem; }
 .papers a { display: inline-block; line-height: 1.4; margin-bottom: .3rem; }
+.lectures { list-style: none; margin: 1.25rem 0 0; padding: 0; }
+.lectures li {
+  display: grid;
+  grid-template-columns: 4ch minmax(0, 1fr);
+  column-gap: clamp(.85rem, 3vw, 1.5rem);
+  align-items: baseline;
+  line-height: 1.4;
+  text-wrap: balance;
+  break-inside: avoid;
+}
+.lectures li + li { margin-top: 1.25rem; }
+.lectures time { color: var(--muted); font-variant-numeric: tabular-nums; }
+.lectures .details { margin: .25rem 0 0; }
 address { font-style: normal; margin-bottom: 1.08rem; }
 .papers cite { font-style: normal; }
 
